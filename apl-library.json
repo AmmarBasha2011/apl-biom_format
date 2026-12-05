@@ -1,0 +1,20 @@
+{
+  "name": "biom_format",
+  "package": "biom_format",
+  "version": "1.0.0",
+  "title": "مكتبة biom_format — مكتبة biom للغة APL للغة APL",
+  "description": "مكتبة biom للغة APL. كلمات عربية للغة APL تلف حزمة biom.",
+  "entry": "biom_format_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "biom_format"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "biom_format"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-biom_format"
+}
