@@ -1,3 +1,5 @@
+Last updated: 2026-12-05
+
 # مكتبة biom_format للغة APL
 
 مكتبة biom للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `biom`.
